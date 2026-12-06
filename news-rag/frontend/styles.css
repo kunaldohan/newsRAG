@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+/* Base */
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Background */
+.stApp {
+    background-color: #0d1117;
+    color: #e6edf3;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #161b22 !important;
+    border-right: 1px solid #30363d;
+}
+[data-testid="stSidebar"] .stMarkdown,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] .stSelectbox label {
+    color: #8b949e !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+}
+
+/* Logo */
+.news-logo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: #e6edf3;
+    padding: 12px 0 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.news-logo span {
+    color: #7c3aed;
+}
+
+/* Header */
+.page-header {
+    text-align: center;
+    padding: 20px 0 28px 0;
+}
+.page-header h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #e6edf3;
+    margin-bottom: 6px;
+}
+.page-header h1 span { color: #7c3aed; }
+/* Search bar */
+.stTextInput > div > div > input {
+    background-color: #161b22 !important;
+    border: 1px solid #30363d !important;
+    border-radius: 10px !important;
+    color: #e6edf3 !important;
+    padding: 14px 18px !important;
+    font-size: 15px !important;
+}
+.stTextInput > div > div > input:focus {
+    border-color: #7c3aed !important;
+    box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.15) !important;
+}
+.stTextInput > div > div > input::placeholder {
+    color: #484f58 !important;
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(135deg, #7c3aed 0%, #5b21b6 100%) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    padding: 0 24px !important;
+    height: 50px !important;
+    width: 100% !important;
+    transition: all 0.2s ease !important;
+    letter-spacing: 0.02em !important;
+}
+.stButton > button:hover {
+    background: linear-gradient(135deg, #6d28d9 0%, #4c1d95 100%) !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 15px rgba(124, 58, 237, 0.35) !important;
+}
+
+/* Select boxes */
+.stSelectbox > div > div {
+    background-color: #161b22 !important;
+    border: 1px solid #30363d !important;
+    border-radius: 8px !important;
+    color: #e6edf3 !important;
+}
+.stSelectbox > div > div:hover {
+    border-color: #7c3aed !important;
+}
+
+/* Summary card */
+.llm-badge {
+    background: rgba(34, 197, 94, 0.12);
+    color: #22c55e;
+    border: 1px solid rgba(34, 197, 94, 0.25);
+    border-radius: 20px;
+    padding: 3px 10px;
+    font-size: 11px;
+    font-weight: 600;
+}
+.llm-badge-offline {
+    background: rgba(234, 179, 8, 0.12);
+    color: #eab308;
+    border: 1px solid rgba(234, 179, 8, 0.25);
+    border-radius: 20px;
+    padding: 3px 10px;
+    font-size: 11px;
+    font-weight: 600;
+}
+/* Article cards */
+.article-card {
+    background-color: #161b22;
+    border: 1px solid #21262d;
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 12px;
+    transition: all 0.2s ease;
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+}
+.article-card:hover {
+    border-color: #7c3aed;
+    background-color: #1a1f2e;
+    transform: translateX(2px);
+}
+.article-img-placeholder {
+    width: 80px;
+    height: 70px;
+    border-radius: 8px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+}
+.article-body { flex: 1; min-width: 0; }
+.article-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #e6edf3;
+    margin-bottom: 5px;
+    line-height: 1.4;
+}
+.article-meta {
+    font-size: 12px;
+    color: #7c3aed;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+.article-meta span { margin-left: 4px; }
+.article-preview {
+    font-size: 13px;
+    color: #8b949e;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+.article-body a { color: #a78bfa; font-size: 12px; font-weight: 600; }
+.category-tag {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+/* Category tag colors */
+.cat-technology { background: rgba(59,130,246,0.15); color: #60a5fa; border: 1px solid rgba(59,130,246,0.3); }
+.cat-ai { background: rgba(124,58,237,0.15); color: #a78bfa; border: 1px solid rgba(124,58,237,0.3); }
+.cat-politics { background: rgba(239,68,68,0.15); color: #f87171; border: 1px solid rgba(239,68,68,0.3); }
+.cat-business { background: rgba(234,179,8,0.15); color: #fbbf24; border: 1px solid rgba(234,179,8,0.3); }
+.cat-science { background: rgba(34,197,94,0.15); color: #4ade80; border: 1px solid rgba(34,197,94,0.3); }
+.cat-cyber { background: rgba(249,115,22,0.15); color: #fb923c; border: 1px solid rgba(249,115,22,0.3); }
+.cat-sports { background: rgba(20,184,166,0.15); color: #2dd4bf; border: 1px solid rgba(20,184,166,0.3); }
+.cat-general { background: rgba(107,114,128,0.15); color: #9ca3af; border: 1px solid rgba(107,114,128,0.3); }
+
+/* Pipeline bar */
+.pipeline-bar {
+    background-color: #161b22;
+    border-top: 1px solid #21262d;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+/* Dividers */
+hr { border-color: #21262d; margin: 20px 0; }
+
+/* Dark mode scrollbars */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0d1117; }
+::-webkit-scrollbar-thumb { background: #30363d; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #484f58; }
+
+/* Hide streamlit branding */
+#MainMenu, footer, header { visibility: hidden; }
+.block-container { padding-top: 1rem !important; }
